@@ -1,0 +1,7 @@
+username,password,academicStatus,years
+testuser,TestPass1!,student,2
+testuser2,TestPass2!,teacher,5
+testuser3,TestPass3!,student,2
+testuser4,TestPass4!,teacher,6
+testuser5,TestPass5!,other,1
+testuser6,TestPass6!,student,3
